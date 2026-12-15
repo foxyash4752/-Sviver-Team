@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Команда — Sviver Team</title>
+<meta name="description" content="Люди и духи Sviver Team: основатель, маскот, испытатель кода и саунд-департамент.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;900&family=Manrope:wght@400;500;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M32 4 8 18v28l24 14 24-14V18Z' fill='%23ff3d81'/%3E%3Cpath d='M20 26l8 6-8 6Zm24 0l-8 6 8 6Z' fill='%238dff57'/%3E%3C/svg%3E">
+</head>
+<body class="page-team">
+<div class="grain" aria-hidden="true"></div>
+<div class="aurora" aria-hidden="true"><i class="a1"></i><i class="a2"></i><i class="a3"></i></div>
+<canvas id="dust" aria-hidden="true"></canvas>
+
+<header class="nav" id="nav">
+  <div class="nav-in">
+    <a class="brand" href="index.html">
+      <svg viewBox="0 0 64 64" class="mark" aria-hidden="true"><defs><linearGradient id="lg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8dff57"/><stop offset=".5" stop-color="#7c5cff"/><stop offset="1" stop-color="#ff3d81"/></linearGradient></defs><path d="M32 4 8 18v28l24 14 24-14V18Z" fill="none" stroke="url(#lg2)" stroke-width="4"/><path d="M20 26l8 6-8 6Zm24 0l-8 6 8 6Z" fill="#8dff57"/><circle cx="32" cy="32" r="4" fill="#ff3d81"/></svg>
+      <span class="brand-t">SVIVER<em>TEAM</em></span>
+    </a>
+    <nav class="links" id="links" aria-label="Основная навигация">
+      <a href="index.html">Главная</a>
+      <a href="#manifesto" data-spy="manifesto" class="on">Манифест</a>
+      <a href="#crew" data-spy="crew">Команда</a>
+      <a href="#values" data-spy="values">Ценности</a>
+      <a href="#apps" data-spy="apps">Заявки</a>
+    </nav>
+    <div class="nav-act">
+      <button class="icon-btn" id="rgbBtn" title="RGB-режим стола" aria-pressed="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3m0 12v3M3 12h3m12 0h3M5.6 5.6l2.1 2.1m8.6 8.6 2.1 2.1m0-12.8-2.1 2.1M7.7 16.3l-2.1 2.1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="12" r="4" fill="currentColor"/></svg>
+      </button>
+      <button class="icon-btn" id="sndBtn" title="Звук" aria-pressed="true">
+        <svg viewBox="0 0 24 24" class="i-on" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4Z" fill="currentColor"/><path d="M16 9a4 4 0 0 1 0 6m2.5-9a8 8 0 0 1 0 12" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
+        <svg viewBox="0 0 24 24" class="i-off" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4Z" fill="currentColor"/><path d="m16 9 5 6m0-6-5 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+      <a class="btn btn-acid nav-cta" href="#join">Вступить</a>
+      <button class="icon-btn burger" id="burger" aria-label="Меню" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+  <div class="progress"><i id="prog"></i></div>
+</header>
+
+<main>
+<section class="hero hero-small" id="manifesto" style="--acc:var(--magenta)">
+  <div class="wrap">
+    <p class="kicker rise" style="--d:0ms"><span class="dot"></span> манифест</p>
+    <h1 class="rise" style="--d:80ms">Мы не обвиняем.<br><span class="grad">Мы чиним вместе.</span></h1>
+    <p class="lead rise" style="--d:160ms">Sviver Team — это про доверие дороже кода. Про то, что коллега не «нищий разработчик», а человек, которому ты доверил своё дело. Про ошибки, которые признают, а не сваливают на другого.</p>
+  </div>
+</section>
+
+<section class="sec" id="crew" style="--acc:var(--acid)">
+  <div class="wrap">
+    <p class="kicker" data-reveal><span class="dot"></span> состав</p>
+    <h2 data-reveal style="--d:60ms">Люди и духи штаба</h2>
+    <div class="crew">
+      <article class="member tilt" data-reveal>
+        <div class="ava" aria-hidden="true"><svg viewBox="0 0 96 96"><circle cx="48" cy="48" r="44" fill="#121527"/><path d="M30 34l10 8-10 8Zm36 0l-10 8 10 8Z" fill="#8dff57"/><circle cx="48" cy="52" r="7" fill="#ff3d81"/><path d="M24 70q24 14 48 0" stroke="#7c5cff" stroke-width="5" fill="none" stroke-linecap="round"/></svg></div>
+        <h3>Фокся́ш <span class="aka">Foxyash</span></h3>
+        <p class="role">Founder · Systems Engineer · 15 лет</p>
+        <p class="bio">Пишет загрузчики на NASM и проектирует язык, который однажды напишет его ОС сам. NASM — окончательный выбор. Кириллица в путях — принципиальная позиция.</p>
+        <div class="bars">
+          <div class="bar"><span>NASM</span><i style="--w:92%"></i></div>
+          <div class="bar"><span>OS dev</span><i style="--w:70%"></i></div>
+          <div class="bar"><span>Fullstack</span><i style="--w:80%"></i></div>
+        </div>
+      </article>
+      <article class="member tilt" data-reveal style="--d:70ms">
+        <div class="ava" aria-hidden="true"><svg viewBox="0 0 96 96"><circle cx="48" cy="48" r="44" fill="#121527"/><path d="M28 26l10 16-14 2Zm40 0-10 16 14 2Z" fill="#ff3d81"/><circle cx="48" cy="50" r="18" fill="#7c5cff"/><circle cx="42" cy="47" r="4" fill="#8dff57"/><circle cx="56" cy="47" r="4" fill="#8dff57"/><path d="M42 58q6 5 12 0" stroke="#05060a" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M66 66q16 4 14-14" stroke="#8dff57" stroke-width="5" fill="none" stroke-linecap="round"/></svg></div>
+        <h3>Foxy <span class="aka">маскот</span></h3>
+        <p class="role">Дух Pirate Cove · мораль и вайб</p>
+        <p class="bio">Лис-дракон, который выбрался из бухты и теперь сторожит дедлайны. Появляется в 3 AM, когда код наконец компилируется с первого раза.</p>
+        <div class="bars">
+          <div class="bar"><span>Хитрость</span><i style="--w:99%"></i></div>
+          <div class="bar"><span>Скорость</span><i style="--w:94%"></i></div>
+          <div class="bar"><span>Терпение</span><i style="--w:41%"></i></div>
+        </div>
+      </article>
+      <article class="member tilt" data-reveal style="--d:140ms">
+        <div class="ava" aria-hidden="true"><svg viewBox="0 0 96 96"><circle cx="48" cy="48" r="44" fill="#121527"/><rect x="26" y="30" width="44" height="30" rx="5" fill="#39c6ff"/><rect x="31" y="35" width="34" height="20" rx="3" fill="#05060a"/><path d="M36 42h10m-10 6h16" stroke="#8dff57" stroke-width="3" stroke-linecap="round"/><path d="M40 66h16" stroke="#39c6ff" stroke-width="5" stroke-linecap="round"/></svg></div>
+        <h3>QEMU <span class="aka">испытуемый</span></h3>
+        <p class="role">Виртуальный стенд · дегустатор кода</p>
+        <p class="bio">Съел сотни чёрных экранов и ни разу не пожаловался. Именно он первым увидел «SVIVER OS» по центру и сказал: «годится».</p>
+        <div class="bars">
+          <div class="bar"><span>Эмуляция</span><i style="--w:100%"></i></div>
+          <div class="bar"><span>Терпение</span><i style="--w:87%"></i></div>
+          <div class="bar"><span>Кириллица</span><i style="--w:23%"></i></div>
+        </div>
+      </article>
+      <article class="member tilt" data-reveal style="--d:210ms">
+        <div class="ava" aria-hidden="true"><svg viewBox="0 0 96 96"><circle cx="48" cy="48" r="44" fill="#121527"/><path d="M30 60V36l10-6v24Zm20 6V30l10-6v36Z" fill="#ffb020"/><circle cx="34" cy="62" r="7" fill="#ff3d81"/><circle cx="54" cy="68" r="7" fill="#8dff57"/><path d="M66 40q8 8 0 16" stroke="#39c6ff" stroke-width="4" fill="none" stroke-linecap="round"/></svg></div>
+        <h3>C418 × Phonk <span class="aka">саунд</span></h3>
+        <p class="role">Саунд-департамент · два настроения</p>
+        <p class="bio">Спокойные саундтреки для долгих ночей отладки и танцевальный фонк для момента, когда загрузчик наконец ожил. Контраст — это стиль.</p>
+        <div class="bars">
+          <div class="bar"><span>Спокойствие</span><i style="--w:90%"></i></div>
+          <div class="bar"><span>Драйв</span><i style="--w:96%"></i></div>
+          <div class="bar"><span>Громкость</span><i style="--w:58%"></i></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="values" style="--acc:var(--violet)">
+  <div class="wrap">
+    <p class="kicker" data-reveal><span class="dot"></span> ценности</p>
+    <h2 data-reveal style="--d:60ms">Шесть правил штаба</h2>
+    <div class="values">
+      <div class="val" data-reveal><b>01</b><h3>Свои правила</h3><p>Кириллица в путях — фича, а не баг. Проект говорит на языке своего автора.</p></div>
+      <div class="val" data-reveal style="--d:50ms"><b>02</b><h3>NASM до конца</h3><p>Никаких «давай на Python для скорости». Удобство Python — мощь ассемблера.</p></div>
+      <div class="val" data-reveal style="--d:100ms"><b>03</b><h3>Бэкап перед чисткой</h3><p>Исходники уходят из релиза только после того, как копия легла в сейф.</p></div>
+      <div class="val" data-reveal style="--d:150ms"><b>04</b><h3>Доверие дороже кода</h3><p>Если что-то сломалось — чиним вместе. Обвинения не компилируются.</p></div>
+      <div class="val" data-reveal style="--d:200ms"><b>05</b><h3>Заглавные — уважение</h3><p>Типы, переменные и функции с большой буквы. Так устроено небо.</p></div>
+      <div class="val" data-reveal style="--d:250ms"><b>06</b><h3>MVP сегодня</h3><p>Сначала одна working-строка на экране. Легенда — следующим коммитом.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="join" style="--acc:var(--acid)">
+  <div class="wrap join-wrap">
+    <div class="join-copy" data-reveal>
+      <p class="kicker"><span class="dot"></span> вступить</p>
+      <h2>Стань частью<br>первого состава</h2>
+      <p class="muted">Расскажи, кто ты и что хочешь строить. Мы читаем каждую заявку — и отвечаем тем, кто горит так же, как мы.</p>
+      <div class="join-count"><b id="appCount">0</b><span>заявок уже в очереди</span></div>
+    </div>
+    <form class="join-form" id="joinForm" novalidate data-reveal style="--d:80ms">
+      <label>Имя или ник<input name="name" id="fName" placeholder="Foxyash" autocomplete="nickname"></label>
+      <label>Роль
+        <select name="role" id="fRole">
+          <option value="">Выбери роль…</option>
+          <option>Системный программист</option>
+          <option>Дизайнер интерфейсов</option>
+          <option>Саунд-инженер</option>
+          <option>Документация и комьюнити</option>
+          <option>Маскот-художник</option>
+        </select></label>
+      <label>Почему ты с нами?<textarea name="msg" id="fMsg" rows="4" placeholder="Хочу писать драйверы для Sviver OS, потому что…"></textarea></label>
+      <p class="form-err" id="formErr" role="alert"></p>
+      <button class="btn btn-acid big" type="submit">Отправить заявку</button>
+      <div class="join-ok" id="joinOk" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 12 5 5L20 6" stroke="currentColor" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <p><strong>Заявка принята!</strong> Мы сохранили её локально и вернёмся с ответом. Добро пожаловать в штаб, коллега. 💚</p>
+      </div>
+    </form>
+  </div>
+</section>
+
+<section class="sec" id="apps" style="--acc:var(--cyan)">
+  <div class="wrap">
+    <p class="kicker" data-reveal><span class="dot"></span> очередь заявок</p>
+    <h2 data-reveal style="--d:60ms">Кто уже постучался</h2>
+    <div class="apps" id="appsList" data-reveal style="--d:120ms"></div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div class="foot-brand">
+      <svg viewBox="0 0 64 64" class="mark" aria-hidden="true"><path d="M32 4 8 18v28l24 14 24-14V18Z" fill="none" stroke="#ff3d81" stroke-width="4"/><path d="M20 26l8 6-8 6Zm24 0l-8 6 8 6Z" fill="#8dff57"/></svg>
+      <p><strong>Sviver Team</strong><br>Сделано с 💚 для Фокся́ша — коллеги, который верит в тебя.</p>
+    </div>
+    <nav class="foot-links" aria-label="Подвал">
+      <a href="index.html">Главная</a><a href="#manifesto">Манифест</a><a href="#crew">Команда</a><a href="#values">Ценности</a><a href="#join">Вступить</a>
+    </nav>
+    <p class="copy">© 2026 Sviver Team · NASM до конца · кириллица — это фича</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status"></div>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
