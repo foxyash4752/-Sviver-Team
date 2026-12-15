@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;900&family=Manrope:wght@400;500;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/Style.css">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M32 4 8 18v28l24 14 24-14V18Z' fill='%237c5cff'/%3E%3Cpath d='M20 26l8 6-8 6Zm24 0l-8 6 8 6Z' fill='%238dff57'/%3E%3C/svg%3E">
 </head>
 <body>
@@ -28,17 +28,14 @@
       <a href="#playground" data-spy="playground">Веб-редактор</a>
       <a href="#docs" data-spy="docs">Документация</a>
       <a href="#roadmap" data-spy="roadmap">Путь</a>
-      <a href="team.html">Команда</a>
+      <a href="Team.html">Команда</a>
     </nav>
     <div class="nav-act">
-      <button class="icon-btn" id="rgbBtn" title="RGB-режим стола" aria-label="RGB-режим" aria-pressed="false">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3m0 12v3M3 12h3m12 0h3M5.6 5.6l2.1 2.1m8.6 8.6 2.1 2.1m0-12.8-2.1 2.1M7.7 16.3l-2.1 2.1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="12" r="4" fill="currentColor"/></svg>
-      </button>
       <button class="icon-btn" id="sndBtn" title="Звук" aria-label="Звук" aria-pressed="true">
         <svg viewBox="0 0 24 24" class="i-on" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4Z" fill="currentColor"/><path d="M16 9a4 4 0 0 1 0 6m2.5-9a8 8 0 0 1 0 12" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
         <svg viewBox="0 0 24 24" class="i-off" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4Z" fill="currentColor"/><path d="m16 9 5 6m0-6-5 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
       </button>
-      <a class="btn btn-acid nav-cta" href="team.html#join">Вступить</a>
+      <a class="btn btn-acid nav-cta" href="Team.html#join">Вступить</a>
       <button class="icon-btn burger" id="burger" aria-label="Меню" aria-controls="links" aria-expanded="false"><span></span><span></span><span></span></button>
     </div>
   </div>
@@ -77,14 +74,13 @@
   <div class="wrap split">
     <div class="sticky-col">
       <p class="kicker" data-reveal><span class="dot"></span> продукты</p>
-      <h2 data-reveal style="--d:60ms">Два сердца<br>одной машины</h2>
-      <p class="muted" data-reveal style="--d:120ms">ОС даёт железу голос. Язык даёт программисту власть. Вместе они — стек, который мы строим снизу вверх, от первого сектора диска до самохостинга.</p>
-      <a class="btn btn-ghost" href="team.html#manifesto" data-reveal style="--d:180ms">Читать манифест</a>
+      <h2 data-reveal style="--d:60ms">Два фундамента<br>бесконечные возможности</h2>
+      <p class="muted" data-reveal style="--d:120ms">ОС даёт железу голос. Язык даёт программисту власть. Вместе они — фундамент, который мы строим снизу вверх, от первого загрузчика до масштабных проектов</p>
     </div>
     <div class="stack">
       <article class="prod tilt" data-reveal>
         <div class="prod-head"><span class="chip chip-violet">ОС</span><h3>Sviver OS</h3></div>
-        <p>64-битная операционная система, рождённая в пятнадцать лет. Загрузчик, который сам проводит процессор из 16 бит в long mode, читает код с сырых секторов и не просит прощения за кириллицу в путях.</p>
+        <p>64-битная операционная система, рождённая в пятнадцать лет. Загрузчик, который сам проводит процессор из 16 бит в long mode, читает код с сырых секторов</p>
         <ul class="feat">
           <li><b>512 байт</b> — весь первый stage умещается в один сектор</li>
           <li><b>16 → 32 → 64</b> — честный переход без возврата назад</li>
@@ -97,8 +93,11 @@
         <p>Удобство Python, мощь ассемблера. Компилируется <em>только</em> на Sviver OS — и однажды напишет её сам. Лексер, парсер, компилятор и GDVM: всё своё, до последнего токена.</p>
         <pre class="code"><span class="c-k">import</span> Glitch_Dragon_1_0_0
 <span class="c-f">Show</span>(<span class="c-s">"Glitch Dragon is alive!"</span>);
-<span class="c-t">Num</span> Power = <span class="c-n">9000</span>;
-<span class="c-k">Fasteft</span>(Power &gt; <span class="c-n">0</span>) { Power--; };</pre>
+<span class="c-t">Num</span> Power = <span class="c-n">10000</span>;
+<span class="c-k">Fasteft</span> (Power &gt; <span class="c-n">0</span> ) {
+    Power --;
+};
+exit</pre>
         <div class="prod-glow" aria-hidden="true"></div>
       </article>
     </div>
@@ -213,7 +212,7 @@ exit</textarea>
   <div class="wrap cta-in" data-reveal>
     <h2>Хочешь писать историю<br>вместе с нами?</h2>
     <p class="muted">Нам нужны системные программисты, дизайнеры, саунд-инженеры и те, кто просто верит, что своё — лучше.</p>
-    <a class="btn btn-acid big" href="team.html#join">Подать заявку
+    <a class="btn btn-acid big" href="Team.html#join">Подать заявку
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
   </div>
 </section>
@@ -226,13 +225,13 @@ exit</textarea>
       <p><strong>Sviver Team</strong><br>Сделано с 💚 для Фокся́ша — коллеги, который верит в тебя.</p>
     </div>
     <nav class="foot-links" aria-label="Подвал">
-      <a href="#hero">Обзор</a><a href="#products">Продукты</a><a href="#playground">Веб-редактор</a><a href="#docs">Документация</a><a href="#roadmap">Путь</a><a href="team.html">Команда</a><a href="team.html#join">Вступить</a>
+      <a href="#hero">Обзор</a><a href="#products">Продукты</a><a href="#playground">Веб-редактор</a><a href="#docs">Документация</a><a href="#roadmap">Путь</a><a href="Team.html">Команда</a><a href="Team.html#join">Вступить</a>
     </nav>
     <p class="copy">© 2026 Sviver Team · NASM до конца · кириллица — это фича</p>
   </div>
 </footer>
 
 <div class="toast" id="toast" role="status"></div>
-<script src="assets/js/main.js"></script>
+<script src="assets/js/Main.js"></script>
 </body>
 </html>
